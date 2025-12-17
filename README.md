@@ -40,6 +40,20 @@ npm run preview
 - Dev: `npm run dev` then visit http://localhost:5173/agenda_mover/
 - Preview prod: `npm run build && npm run preview`
 
+## Fork/Branch (kiki-atmosera)
+
+- Remote fork: `atmosera` → https://github.com/kiki-atmosera/agenda_mover.git
+- Branch: `feature/kiki-atmosera-pages` (tracks `atmosera/feature/kiki-atmosera-pages`)
+
+### Enable Pages on your fork
+- In the fork (GitHub → Settings → Pages), set Build & deployment to “GitHub Actions”.
+- The workflow at `.github/workflows/deploy.yml` will publish on pushes to the branch’s repo when Actions are enabled.
+- Expected URL: `https://kiki-atmosera.github.io/agenda_mover/` after first successful run.
+
+### Create a PR back to the source repo
+- Use GitHub’s prompt or visit:
+	- https://github.com/kiki-atmosera/agenda_mover/pull/new/feature/kiki-atmosera-pages
+
 ## Notes
 
 - Break and Lunch rows are computed from settings and are not draggable. Change the break/lunch settings to see them move.
