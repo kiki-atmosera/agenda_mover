@@ -19,6 +19,14 @@ npm run dev
 
 Open the local URL printed by Vite (usually http://localhost:5173).
 
+## Using the app
+
+- **Sections:** Use the Sections panel to add, rename, order, and assign a day (1–10) to each section. Sections are shown in ascending `order`.
+- **Activities:** Add rows in the agenda table with title, owner, slide number, duration (minutes), files, details, and notes.
+- **Reorder:** Drag and drop activities within and across sections (powered by `@dnd-kit`).
+- **Day config:** Set start/end, break interval/duration, lunch target/duration. The schedule engine auto-inserts Break/Lunch rows and warns about end-of-day overflow.
+- **Print:** Use the Print View button in the Data panel to open a clean, monochrome layout that auto-opens the system print dialog.
+
 ## Build
 
 ```powershell
@@ -39,6 +47,20 @@ npm run preview
 ### Local tips
 - Dev: `npm run dev` then visit http://localhost:5173/agenda_mover/
 - Preview prod: `npm run build && npm run preview`
+
+## Data: export, import, CSV
+
+- **Export JSON:** Downloads a shareable snapshot: sections, activities, config, and computed injections.
+- **Export CSV:** Saves activities with their section names (no computed rows). Columns:
+	- `Section, Title, Owner, SlideNumber, DurationMin, Files, Details, Notes`
+- **Import JSON/CSV:** Accepts a previously exported JSON or a CSV with the columns above. Unknown sections in CSV are created automatically.
+- **Storage:** State and preferences persist in `localStorage` under versioned keys.
+
+## Print view
+
+- Opens a dedicated page and triggers print automatically.
+- Columns: Time, Slides, Item, Description. Break/Lunch/Overflow are rendered as computed rows.
+- To print only a subset, filter or adjust sections before opening Print View.
 
 ## Fork/Branch (kiki-atmosera)
 
